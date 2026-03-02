@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: .3s;
+}
+
+.nav__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+    font-size: 20px;
+}
+
+.nav__right {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    color: gray;
+}
+
+.nav__right span {
+    color: #36536B;
+}
+
+.nav__left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    font-size: 20px;
+    color: #36536B;
+}
+
+.nav__btn {
+    background: #b13a63;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.nav__btn a {
+    color: white;
+}
+
+.nav__btn:hover {
+    transform: scale(1.05);
+}
+
+.container {
+    padding: 0 20px;
+    margin: 0 auto;
+    max-width: 1400px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size: 72px;
+    color: #36536B;
+}
+
+
+.phone {
+    width: 300px;
+    position: relative;
+}
+
+.phone img {
+    width: 100%;
+    width: 490px;
+}
+
+
+.notification {
+    position: absolute;
+    top: 160px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 85%;
+    background: #fff;
+    border-radius: 10px;
+    padding: 12px 14px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .25);
+    font-size: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.notification {
+    top: 50%;
+    left: 72%;
+    transform: translate(-50%, -50%);
+}
+
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.title {
+    color: #e60000;
+    font-weight: bold;
+}
+
+.now {
+    font-size: 12px;
+    color: #888;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.sc__h1 h1 {
+    font-size: 48px;
+}
+
+.sc__h1 p {
+    font-size: 20px;
+    color: #6C8294;
+    margin-top: 20px;
+}
+
+.sc__h1 span {
+    color: #36536B;
+}
+
+
+.imgs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 300px;
+    justify-content: space-around;
+    background-color: #6C8294;
+}
+
+.img1 {
+    align-items: center;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.p1 p {
+    align-items: center;
+    text-align: center;
+    margin-top: 40px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.img1 span {
+    color: #36536B;
+}
+
+.footer__left {
+    display: flex;
+    margin-top: 60px;
+    justify-content: space-around;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    font-size: 20px;
+}
+
+.gk {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.links2 {
+    display: flex;
+    gap: 40px;
+    color: #FBFCFE;
+}
+
+.end {
+    background-color: #1B262F;
+}
+
+.footer__left span {
+    color: white;
+}
+
+.footer__left p {
+    color: gray;
+}
+
+.footer{
+    width: 9440;
+    height: 900;
+    font-weight:  2900px;
+}
+
+
+
+
+
+
+
+/* ================== RESPONSIVE ================== */
+
+/* Planshet (max-width: 1024px) */
+@media (max-width:1024px){
+
+  .card{
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .h1{
+    font-size: 56px;
+  }
+
+  .phone img{
+    width: 360px;
+  }
+
+  .notification{
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .section{
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .imgs{
+    flex-direction: column;
+    gap: 80px;
+  }
+
+}
+
+/* Telefon (max-width: 768px) */
+@media (max-width:768px){
+
+  .nav__bar{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav__left{
+    flex-direction: column;
+  }
+
+  .card{
+    flex-direction: column;
+    font-size: 48px;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .h1{
+    font-size: 42px;
+  }
+
+  .phone img{
+    width: 300px;
+  }
+
+  .notification{
+    width: 85%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .section{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sc__h1 h1{
+    font-size: 36px;
+  }
+
+  .sc__h1 p{
+    font-size: 18px;
+  }
+
+  .imgs{
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .footer__left{
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+}
+
+/* Juda kichik ekranlar (max-width: 480px) */
+@media (max-width:480px){
+
+  .card{
+    font-size: 36px;
+  }
+
+  .h1{
+    font-size: 32px;
+  }
+
+  .phone img{
+    width: 260px;
+  }
+
+  .notification{
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .sc__h1 h1{
+    font-size: 30px;
+  }
+
+  .sc__h1 p{
+    font-size: 16px;
+  }
+
+}
